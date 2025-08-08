@@ -1,0 +1,12 @@
+CHANGES FROM PREVIOUS IMPLEMENTATION:
+- Fixed gameOver method through the checkOver void method by fixing the amountTouching method
+to include checking the piece itself which is being called.
+- This bug fix also fixed the removeMatch method to only remove valid matches.
+- pieceAt method was simplified.
+
+CHANGES TO MODEL FOR HOMEWORK 04:
+- Methods which would be implemented by variations of FourPieceSameGame classes were set to
+protected to enable extension of the class.
+- Methods include removeMatch, amountTouching, swap, and checkOver.
+- Fields in FourPieceSameGame were also set to protected to enable their use by the extending
+classes.
